@@ -1,0 +1,32 @@
+name: task2
+description: A new Flutter project for mobile programming.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# --- DAFTAR PAKET ---
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Paket-paket yang kita butuhkan
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.7.0
+  geolocator: ^11.1.0
+  geocoding: ^3.0.0
+
+# --- PAKET DEVELOPMENT (Biarkan saja) ---
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# --- KONFIGURASI FLUTTER ---
+flutter:
+  uses-material-design: true
+
+  # Mendaftarkan folder gambar Anda
+  assets:
+    - assets/images/
